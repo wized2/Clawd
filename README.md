@@ -1,17 +1,17 @@
 # Clawd
 
-Unofficial fan app: a living **Clawd** (Claude Code’s pixel crab mascot) for Android — app + home-screen widget, Claude-inspired UI.
+Unofficial fan app: a living **Clawd** (Claude’s pixel crab) for Android — polished Claude-inspired UI, companion modes, and a home-screen widget.
 
 > Not affiliated with Anthropic. Clawd and Claude are trademarks of Anthropic.
 
 ## Features
 
-- **Living Clawd** — idle, blink, wave, typing, happy, sleepy with soft bob animation
-- **Mood picker** or auto **Live** cycle
-- **Summon Claude** — opens the official Claude app (or Play Store / claude.ai)
-- **Send to Claude** — share sheet / Claude share receiver
-- **Home widget** — 2×2, tap to cycle moods (preview images included)
-- Signed **release CI** on push to `main`
+- **Stage presence** — soft glow, bob animation, mood cross-fades
+- **Modes** — Live · Focus · Chill · Cheer · Night · Curious · Manual
+- **Moods** — idle, happy, blink, sleepy, wave, typing, curious, think, celebrate, love
+- **Open Claude** / **Send to Claude**
+- **Home widget** — tap to cycle moods
+- Signed **release CI** on `main`
 
 ## Package
 
