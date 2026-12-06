@@ -1,0 +1,2 @@
+-keep class com.endroid.clawd.** { *; }
+-dontwarn com.endroid.clawd.**

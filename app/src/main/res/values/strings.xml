@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clawd</string>
+    <string name="widget_label">Clawd</string>
+    <string name="widget_description">A living Clawd on your home screen. Tap to change mood, long-press for options.</string>
+    <string name="summon_claude">Summon Claude</string>
+    <string name="send_to_claude">Message Claude</string>
+    <string name="unofficial_note">Unofficial fan app. Clawd and Claude are trademarks of Anthropic.</string>
+</resources>
