@@ -13,6 +13,14 @@ Unofficial fan app: a living **Clawd** (Claude’s pixel crab) for Android — p
 - **Home widget** — tap to cycle moods
 - Signed **release CI** on `main`
 
+## Art fidelity
+
+Sprites rebuilt from the official Anthropic Clawd still (`claude.ai/images/clawd/core/Clawd-Still.png`):
+
+- Body `#D87656`, shading `#BE684D`
+- Square wide-set eyes, blocky body, four stubby legs
+- Adaptive launcher icon uses the same pixel grid
+
 ## Package
 
 `com.endroid.clawd`

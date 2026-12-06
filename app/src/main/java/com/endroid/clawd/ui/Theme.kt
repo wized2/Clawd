@@ -13,7 +13,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
 // Claude-inspired warm editorial palette
-val ClawdTerracotta = Color(0xFFD97757)
+val ClawdTerracotta = Color(0xFFD87656)
 val ClawdAccent = Color(0xFFCC785C)
 val ClawdTerracottaDeep = Color(0xFFB85C40)
 val ClawdCream = Color(0xFFFAF7F2)
