@@ -113,7 +113,7 @@ fun HomeScreen() {
     )
 
     Column(
-        modifier = Modifier
+        <<<KEEP>>>
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
             .statusBarsPadding()
@@ -135,12 +135,12 @@ fun HomeScreen() {
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,
-            modifier = Modifier.padding(top = 4.dp, bottom = 20.dp),
+            <<<KEEP>>>.padding(top = 4.dp, bottom = 20.dp),
         )
 
         // Stage
         Box(
-            modifier = Modifier
+            <<<KEEP>>>
                 .fillMaxWidth()
                 .height(260.dp)
                 .clip(RoundedCornerShape(28.dp))
@@ -161,14 +161,14 @@ fun HomeScreen() {
                     painter = painterResource(m.drawableRes),
                     contentDescription = m.label,
                     contentScale = ContentScale.Fit,
-                    modifier = Modifier
+                    <<<KEEP>>>
                         .size(168.dp)
                         .graphicsLayer { translationY = if (m == ClawdMood.Sleepy) 0f else -offsetY },
                 )
             }
             Text(
                 text = mood.label,
-                modifier = Modifier
+                <<<KEEP>>>
                     .align(Alignment.BottomCenter)
                     .padding(bottom = 14.dp)
                     .clip(RoundedCornerShape(20.dp))
@@ -179,20 +179,20 @@ fun HomeScreen() {
             )
         }
 
-        Spacer(Modifier = Modifier.height(16.dp))
+        Spacer(<<<KEEP>>>.height(16.dp))
 
         Text(
             "Mood",
             style = MaterialTheme.typography.titleSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier
+            <<<KEEP>>>
                 .fillMaxWidth()
                 .padding(bottom = 8.dp),
         )
         FlowRow(
             horizontalArrangement = Arrangement.spacedBy(8.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp),
-            modifier = Modifier.fillMaxWidth(),
+            <<<KEEP>>>.fillMaxWidth(),
         ) {
             ClawdMood.entries.forEach { m ->
                 FilterChip(
@@ -219,27 +219,27 @@ fun HomeScreen() {
             )
         }
 
-        Spacer(Modifier = Modifier.height(22.dp))
+        Spacer(<<<KEEP>>>.height(22.dp))
 
         Button(
             onClick = { ClaudeLauncher.summon(context) },
-            modifier = Modifier
+            <<<KEEP>>>
                 .fillMaxWidth()
                 .height(52.dp),
             shape = RoundedCornerShape(16.dp),
             colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary),
         ) {
             Icon(Icons.Outlined.OpenInNew, contentDescription = null)
-            Spacer(Modifier = Modifier.size(8.dp))
+            Spacer(<<<KEEP>>>.size(8.dp))
             Text("Summon Claude", fontWeight = FontWeight.SemiBold)
         }
 
-        Spacer(Modifier = Modifier.height(12.dp))
+        Spacer(<<<KEEP>>>.height(12.dp))
 
         OutlinedTextField(
             value = message,
             onValueChange = { message = it },
-            modifier = Modifier.fillMaxWidth(),
+            <<<KEEP>>>.fillMaxWidth(),
             placeholder = { Text("Write something for Claude…") },
             shape = RoundedCornerShape(16.dp),
             colors = OutlinedTextFieldDefaults.colors(
@@ -248,26 +248,26 @@ fun HomeScreen() {
             ),
             maxLines = 3,
         )
-        Spacer(Modifier = Modifier.height(8.dp))
+        Spacer(<<<KEEP>>>.height(8.dp))
         OutlinedButton(
             onClick = {
                 val text = message.ifBlank { "Hello from Clawd!" }
                 ClaudeLauncher.shareMessage(context, text)
             },
-            modifier = Modifier
+            <<<KEEP>>>
                 .fillMaxWidth()
                 .height(48.dp),
             shape = RoundedCornerShape(16.dp),
         ) {
             Icon(Icons.Outlined.ChatBubbleOutline, contentDescription = null)
-            Spacer(Modifier = Modifier.size(8.dp))
+            Spacer(<<<KEEP>>>.size(8.dp))
             Text("Send to Claude")
         }
 
-        Spacer(Modifier = Modifier.height(20.dp))
+        Spacer(<<<KEEP>>>.height(20.dp))
 
         Row(
-            modifier = Modifier
+            <<<KEEP>>>
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(16.dp))
                 .background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f))
@@ -279,7 +279,7 @@ fun HomeScreen() {
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.primary,
             )
-            Spacer(Modifier = Modifier.size(10.dp))
+            Spacer(<<<KEEP>>>.size(10.dp))
             Column {
                 Text("Home screen widget", fontWeight = FontWeight.Medium)
                 Text(
@@ -290,13 +290,13 @@ fun HomeScreen() {
             }
         }
 
-        Spacer(Modifier = Modifier.height(16.dp))
+        Spacer(<<<KEEP>>>.height(16.dp))
         Text(
             text = "Unofficial fan app. Clawd & Claude are trademarks of Anthropic.",
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,
-            modifier = Modifier.padding(bottom = 12.dp),
+            <<<KEEP>>>.padding(bottom = 12.dp),
         )
     }
 }
