@@ -4,15 +4,15 @@ import com.endroid.clawd.R
 
 enum class ClawdMood(val label: String, val drawableRes: Int) {
     Idle("Idle", R.drawable.clawd_idle),
-    Happy("Happy", R.drawable.clawd_happy),
-    Blink("Blink", R.drawable.clawd_blink),
-    Sleepy("Sleepy", R.drawable.clawd_sleepy),
-    Wave("Wave", R.drawable.clawd_wave),
-    Typing("Typing", R.drawable.clawd_typing),
-    Curious("Curious", R.drawable.clawd_curious),
-    Think("Think", R.drawable.clawd_think),
-    Celebrate("Celebrate", R.drawable.clawd_celebrate),
-    Love("Love", R.drawable.clawd_love);
+    Happy("Happy", R.drawable.clawd_idle),
+    Blink("Blink", R.drawable.clawd_idle),
+    Sleepy("Sleepy", R.drawable.clawd_idle),
+    Wave("Wave", R.drawable.clawd_idle),
+    Typing("Typing", R.drawable.clawd_idle),
+    Curious("Curious", R.drawable.clawd_idle),
+    Think("Think", R.drawable.clawd_idle),
+    Celebrate("Celebrate", R.drawable.clawd_idle),
+    Love("Love", R.drawable.clawd_idle);
 
     companion object {
         fun fromOrdinalSafe(i: Int): ClawdMood {

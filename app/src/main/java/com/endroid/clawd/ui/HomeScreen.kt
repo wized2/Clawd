@@ -1,6 +1,8 @@
 package com.endroid.clawd.ui
 
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
@@ -59,6 +61,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -82,9 +85,9 @@ import kotlinx.coroutines.delay
 @Composable
 fun HomeScreen() {
     val context = LocalContext.current
-    var mode by remember { mutableStateOf(ClawdMode.Live) }
-    var mood by remember { mutableStateOf(ClawdMood.Idle) }
-    var message by remember { mutableStateOf("") }
+    var mode by rememberSaveable { mutableStateOf(ClawdMode.Live) }
+    var mood by rememberSaveable { mutableStateOf(ClawdMood.Idle) }
+    var message by rememberSaveable { mutableStateOf("") }
 
     LaunchedEffect(mode) {
         if (mode == ClawdMode.Manual) return@LaunchedEffect
@@ -238,8 +241,13 @@ fun HomeScreen() {
             AnimatedContent(
                 targetState = mood,
                 transitionSpec = {
-                    (fadeIn(tween(220)) + scaleIn(initialScale = 0.94f, animationSpec = tween(220))) togetherWith
-                        (fadeOut(tween(160)) + scaleOut(targetScale = 0.96f, animationSpec = tween(160)))
+                    // A blink lasts 160 ms, so it has to cut instead of cross-fade.
+                    if (initialState == ClawdMood.Blink || targetState == ClawdMood.Blink) {
+                        EnterTransition.None togetherWith ExitTransition.None
+                    } else {
+                        (fadeIn(tween(220)) + scaleIn(initialScale = 0.94f, animationSpec = tween(220))) togetherWith
+                            (fadeOut(tween(160)) + scaleOut(targetScale = 0.96f, animationSpec = tween(160)))
+                    }
                 },
                 label = "mood",
             ) { m ->
